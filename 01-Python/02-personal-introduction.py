@@ -1,0 +1,7 @@
+name = input("Enter your name:")
+college = input("Enter your college name:")
+skill = input("Enter a skill you are learning:")
+print("---------MY INTRODUCTION-----------")
+print("Name:", name)
+print("College:", college)
+print("Currently learning:, skill)
